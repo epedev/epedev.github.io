@@ -31,10 +31,7 @@ export default function Contact() {
           <div className="mt-3 text-blue-500">$ _</div>
         </TerminalWindow>
 
-        <p className="text-xs text-blue-600 mt-6">
-          No embedded form here — a static site has nowhere to send it.
-          GitHub is the reliable channel.
-        </p>
+       
       </div>
       <Footer />
     </main>
