@@ -40,7 +40,7 @@ export default function Home() {
           </p>
           <p className="text-xs text-blue-400 leading-relaxed mb-6">
             Addis Ababa — web app security, recon, decoy infrastructure.
-            Working toward INSA and Ethio-CERT.
+            Working toward INSA.
           </p>
 
           <div className="flex flex-col gap-2 text-sm mb-6">
@@ -61,7 +61,7 @@ export default function Home() {
             </Link>
           </div>
 
-          <TerminalWindow title="epedev@insa:~">
+          <TerminalWindow title="predator@epedev:~">
             <div className="text-blue-500">$ whoami</div>
             <div className="text-blue-100 text-xs mb-3">
               Aspiring red teamer, web app security researcher.
