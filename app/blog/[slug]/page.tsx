@@ -26,18 +26,26 @@ export default function PostPage({ params }: { params: { slug: string } }) {
   }
 
   return (
-    <main className="min-h-screen bg-[#0a0e14] text-blue-200 font-mono">
+    <main className="min-h-screen text-blue-200 font-mono">
       <Nav />
       <div className="max-w-2xl mx-auto px-4 py-16">
-        <h1 className="text-xl text-amber-400 mb-2">{post!.title}</h1>
-        <div className="text-sm text-blue-600 mb-8">{post!.date}</div>
+        <Link
+          href="/blog"
+          className="inline-block mb-8 text-xs text-blue-600 hover:text-amber-400 transition-colors"
+        >
+          ← back
+        </Link>
+        <h1 className="text-xl text-amber-400 mb-2 tracking-tight">
+          {post!.title}
+        </h1>
+        <div className="text-sm text-blue-600 mb-10">{post!.date}</div>
         <article
           className="prose prose-invert max-w-none text-blue-200 leading-relaxed"
           dangerouslySetInnerHTML={{ __html: post!.html }}
         />
         <Link
           href="/blog"
-          className="inline-block mt-10 text-xs text-blue-600 hover:text-amber-400"
+          className="inline-block mt-12 text-xs text-blue-600 hover:text-amber-400 transition-colors"
         >
           ← back
         </Link>

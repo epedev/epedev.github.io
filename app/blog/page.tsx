@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
+import PromptHeader from "@/components/PromptHeader";
 import { getAllPosts } from "@/lib/posts";
 
 export const metadata = { title: "Blog — epedev" };
@@ -9,23 +10,27 @@ export default function BlogIndex() {
   const posts = getAllPosts();
 
   return (
-    <main className="min-h-screen bg-[#0a0e14] text-blue-200 font-mono">
+    <main className="min-h-screen text-blue-200 font-mono">
       <Nav />
       <div className="max-w-2xl mx-auto px-4 py-16">
-        <h1 className="text-xl text-amber-400 mb-8">$ ls ./posts</h1>
-        <ul className="space-y-6">
+        <PromptHeader>ls ./posts</PromptHeader>
+        <ul className="space-y-1">
           {posts.map((post) => (
-            <li key={post.slug} className="border-b border-blue-900 pb-4">
+            <li key={post.slug}>
               <Link
                 href={`/blog/${post.slug}`}
-                className="text-blue-300 hover:text-amber-400"
+                className="group block border border-transparent hover:border-blue-900/60 rounded-md -mx-3 px-3 py-3 transition-colors"
               >
-                {post.title}
+                <span className="text-blue-300 group-hover:text-amber-400 transition-colors">
+                  {post.title}
+                </span>
+                <div className="text-sm text-blue-600">{post.date}</div>
+                {post.excerpt && (
+                  <p className="text-sm text-blue-300/80 mt-1">
+                    {post.excerpt}
+                  </p>
+                )}
               </Link>
-              <div className="text-sm text-blue-600">{post.date}</div>
-              {post.excerpt && (
-                <p className="text-sm text-blue-200 mt-1">{post.excerpt}</p>
-              )}
             </li>
           ))}
           {posts.length === 0 && (
