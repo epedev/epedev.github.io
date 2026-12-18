@@ -54,3 +54,9 @@ export function getPost(slug: string): Post {
     html: marked.parse(content) as string,
   };
 }
+
+function normDate(d: unknown): string {
+  if (d instanceof Date) return d.toISOString().slice(0, 10);
+  return typeof d === "string" ? d : "";
+}
+// then: date: normDate(data.date)  (in both getAllPosts and getPost)
