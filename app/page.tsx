@@ -9,9 +9,9 @@ import Cursor from "@/components/Cursor";
 import { getAllPosts } from "@/lib/posts";
 
 const PROJECT = {
-  name: "Honeypot Intelligence Platform",
+  name: "Honeypot Telemetry Pipeline",
   tag: "flagship",
-  desc: "Decoy infrastructure and threat-classification pipeline: Flask decoy on Azure, structured JSON logging, Postgres ingestion, Grafana visualization. Built to collect and categorize live attack traffic at a scale relevant to CERT-level operations.",
+  desc: "Ran a Flask decoy on a cloud VM and built a Postgres and Grafana pipeline to collect and label the attack traffic it received. The write-up covers where my labels were wrong.",
   stack: ["Flask", "Postgres", "Docker", "Grafana", "psycopg2"],
   href: "https://github.com/epedev/honeypot-intel-platform",
 };
