@@ -39,10 +39,10 @@ export default function Home() {
 
           <h1 className="text-lg text-blue-50 mb-1 tracking-tight">epedev</h1>
           <p className="text-sm text-amber-400 mb-3">
-            Offensive Security Researcher
+            Offensive Security | Web App Security
           </p>
           <p className="text-xs text-blue-400 leading-relaxed mb-6">
-            Addis Ababa — web app security, recon, decoy infrastructure. Aiming at national cyber defense.
+            Addis Ababa — web app security, recon, decoy infrastructure. Writing up what I build and break.
           </p>
 
           <div className="flex flex-col gap-2 text-sm mb-6">
@@ -69,7 +69,7 @@ export default function Home() {
           <TerminalWindow title="predator@epedev:~">
             <div className="text-blue-500">$ whoami</div>
             <div className="text-blue-100 text-xs mb-3">
-              Aspiring red teamer, web app security researcher.
+             Web app security and recon. Building and breaking in a home lab.
             </div>
             <div className="text-blue-500">$ ls</div>
             <div className="text-blue-300 text-xs">projects/</div>
