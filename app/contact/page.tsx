@@ -56,7 +56,7 @@ export default function Contact() {
                 rel="noopener noreferrer"
                 className="text-blue-300 hover:text-amber-400 transition-colors"
               >
-                follow
+                Contact
               </a>
             </div>
           </div>
