@@ -42,8 +42,7 @@ export default function Home() {
             Offensive Security Researcher
           </p>
           <p className="text-xs text-blue-400 leading-relaxed mb-6">
-            Addis Ababa — web app security, recon, decoy infrastructure.
-            Working toward INSA.
+            Addis Ababa — web app security, recon, decoy infrastructure. Aiming at national cyber defense.
           </p>
 
           <div className="flex flex-col gap-2 text-sm mb-6">
