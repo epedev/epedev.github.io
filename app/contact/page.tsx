@@ -29,7 +29,7 @@ export default function Contact() {
             <div>
               <span className="text-blue-600">x</span>{" "}
               <a
-                href="https://x.com/epedev_likdn"
+                href="https://x.com/epedev_"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-blue-300 hover:text-amber-400 transition-colors"
