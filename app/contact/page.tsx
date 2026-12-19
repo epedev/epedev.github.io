@@ -14,7 +14,7 @@ export default function Contact() {
           $ ./contact --send
         </h1>
 
-        <TerminalWindow title="epedev@insa:~/contact">
+        <TerminalWindow title="epedev@hunter:~/contact">
           <div className="text-blue-500">$ cat channels.txt</div>
           <div className="mt-2 space-y-2">
             <div>
