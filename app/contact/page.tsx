@@ -27,8 +27,37 @@ export default function Contact() {
               </a>
             </div>
             <div>
-              <span className="text-blue-600">bugcrowd</span>{" "}
-              <span className="text-blue-300">on request</span>
+              <span className="text-blue-600">x</span>{" "}
+              <a
+                href="https://x.com/epedev_likdn"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-300 hover:text-amber-400 transition-colors"
+              >
+                follow
+              </a>
+            </div>
+            <div>
+              <span className="text-blue-600">linkedin</span>{" "}
+              <a
+                href="https://www.linkedin.com/in/alazar-elias-77564a258"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-300 hover:text-amber-400 transition-colors"
+              >
+                follow
+              </a>
+            </div>
+            <div>
+              <span className="text-blue-600">telegram</span>{" "}
+              <a
+                href="https://t.me/alazar_elias"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-300 hover:text-amber-400 transition-colors"
+              >
+                follow
+              </a>
             </div>
           </div>
           <div className="mt-3 text-blue-500 flex items-center">
