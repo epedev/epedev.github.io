@@ -8,7 +8,7 @@ export default function Contact() {
       <ul className="mt-6 space-y-3">
         {profile.email && <li><a className="prose-link" href={`mailto:${profile.email}`}>{profile.email}</a></li>}
         <li><a className="prose-link" href={`${project.repo}/issues`}>
-        <li><a className="prose-link" href={profile.github}>github.com/epedev</a></li>
+        <li><a className="prose-link" href={profile.github}>github</a></li>
       </ul>
     </>
   );
