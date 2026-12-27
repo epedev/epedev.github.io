@@ -2,6 +2,7 @@
 title: "What 14,307 honeypot requests taught me about my own labeler"
 date: "2026-12-19"
 excerpt: "I built a pipeline to collect and label attack traffic. The most useful result was learning how wrong my labels were."
+image: "blog/attack-category-breakdown.png"
 tags: ["honeypot", "threat-intel", "postgres", "lessons"]
 ---
 
@@ -70,4 +71,4 @@ These are raw request counts. One noisy scanner can dominate a category, so this
 
 Enrichment (ASN, GeoIP, reputation feeds), session or campaign grouping, payload decoding and IOC extraction, ATT&CK and CWE mapping of the categories, and STIX or MISP export. Until those exist, this is a dataset and a pipeline, not intelligence.
 
-The code is at [github.com/epedev/honeypot-intel-platform](https://github.com/epedev/honeypot-intel-platform). The README lists every defect I know of, including the ones above.
+The code is at [github.com/epedev/honeypot-intel-platform](https://github.com/epedev/honeypot-intel-platform). The README tracks known defects, including the labeling problems above.
